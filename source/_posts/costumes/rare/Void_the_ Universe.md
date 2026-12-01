@@ -28,11 +28,11 @@ tags:
     - 特莉絲
     - 摩亞
 category: [時裝,超凡時裝]
-cover: 
+cover: https://i.imgur.com/W16whks.jpeg
 description: "第一套超凡時裝(Ethereal Costume)"
 ---
 
-[![]()]()
+[![](https://i.imgur.com/W16whks.jpeg)](https://i.imgur.com/W16whks.jpeg)
 
 ---
 ## 虛無宇宙(暫譯)(Void the Universe)
@@ -133,22 +133,23 @@ description: "第一套超凡時裝(Ethereal Costume)"
 <!-- tab 夜梟小隊-->
 {% tabs 夜梟小隊立繪 %}
 <!-- tab 沃爾夫姜(Wolfgang)-->
-[![]()]()
+[![](https://i.imgur.com/NqcgKeU.jpeg)](https://i.imgur.com/NqcgKeU.jpeg)
 <!-- endtab -->
 <!-- tab 露娜(Luna)-->
-![(https://i.imgur.com/G999YrZ.png)](https://i.imgur.com/G999YrZ.png)
+[![](https://i.imgur.com/j1aT7TJ.jpeg)](https://i.imgur.com/j1aT7TJ.jpeg)
 <!-- endtab -->
 <!-- tab 索瑪(Soma)-->
+[![](https://i.imgur.com/PA1Riop.jpeg)](https://i.imgur.com/PA1Riop.jpeg)
 [![](https://i.imgur.com/6svLMfI.gif)](https://i.imgur.com/6svLMfI.gif)
 <!-- endtab -->
 <!-- tab 白(Bai)-->
-[![]()]()
+[![](https://i.imgur.com/JW14l1E.jpeg)](https://i.imgur.com/JW14l1E.jpeg)
 <!-- endtab -->
 <!-- tab 賽特(Seth)-->
-[![]()]()
+[![](https://i.imgur.com/Yzk8zXq.jpeg)](https://i.imgur.com/Yzk8zXq.jpeg)
 <!-- endtab -->
 <!-- tab 摩亞(Mois)-->
-[![]()]()
+[![](https://i.imgur.com/W16whks.jpeg)](https://i.imgur.com/W16whks.jpeg)
 <!-- endtab -->
 <!-- tab 宣傳影片-->
 {%youtube  %}

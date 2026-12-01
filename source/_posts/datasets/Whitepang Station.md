@@ -22,12 +22,11 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 
 
 **新材料**
-+ {% inlineImg /img/gear/chromite/HQ_201520_QUEST.PNG 48px %}{% inlineImg /img/gear/chromite/HQ_201521_QUEST.PNG 48px %} 墮落/漆黑的漏洞塊
-	> 透過 **必殺程式（墮落的聖火菲尼克斯 / 漆黑的吉娜葛蕾絲）** 獲得，每次額外獎勵固定獲得 4 個，用於模組的製作與超越
++ {% inlineImg /img/gear/chromite/HQ_201520_QUEST.PNG 48px %}{% inlineImg /img/gear/chromite/HQ_201521_QUEST.PNG 48px %} 漏洞塊
+	> 透過 **必殺程式（野獸王曼提克爾 / 火焰王瑪門）** 獲得，每次額外獎勵固定獲得 / 個，用於模組的製作與超越
 	> 交易限制：<font color=#ff0000> **不可共倉、不可交易** </font>
-+ {% inlineImg /img/gear/chromite/HQ_201523_RESOURCE.PNG 48px %} 燒焦的信仰信物
-	> 透過 **必殺程式（墮落的聖火菲尼克斯 / 漆黑的吉娜葛蕾絲）** 獲得，每次通關可得 1 個
-	> 用於模組的史詩升級
+  + {% inlineImg /img/gear/chromite/HQ_201520_QUEST.PNG 48px %} 紅裝材料
+	> 透過 **必殺程式（鐵血王曼提克爾 / 黃金王瑪門）** 獲得，每次額外獎勵固定獲得 / 個，用於模組超越紅裝
 	> 交易限制：<font color=#ff0000> **不可交易** </font>
 
 > # 副本資訊
