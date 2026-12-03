@@ -101,8 +101,12 @@ description: "第一套超凡時裝(Ethereal Costume)"
 左六為個別角色單獨使用 **<font color=red>右四為全體角色共用</font>**
 
 {% tabs 類型 %}
+
 <!-- tab 黑羊小隊-->
 {% tabs 黑羊小隊立繪 %}
+
+<!-- tab 一般立繪-->
+{% tabs 一般立繪 %}
 <!-- tab 李世河(Seha)-->
 [![]()]()
 <!-- endtab -->
@@ -110,7 +114,7 @@ description: "第一套超凡時裝(Ethereal Costume)"
 [![]()]()
 <!-- endtab -->
 <!-- tab 徐維莉(Yuri)-->
-[![](https://i.imgur.com/b9JjLh7.gif)](https://i.imgur.com/b9JjLh7.gif)
+[![]()]()
 <!-- endtab -->
 <!-- tab J-->
 [![](https://i.imgur.com/3ebxeAF.png)](https://i.imgur.com/3ebxeAF.png)
@@ -121,14 +125,66 @@ description: "第一套超凡時裝(Ethereal Costume)"
 <!-- tab 伊莉雅(Ria)-->
 [![]()]()
 <!-- endtab -->
+{% endtabs %}
+<!-- endtab -->
+
+<!-- tab 特殊立繪-->
+{% tabs 特殊立繪 %}
+<!-- tab 李世河(Seha)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 李雪菲(Seulbi)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 徐維莉(Yuri)-->
+[![](https://i.imgur.com/b9JjLh7.gif)](https://i.imgur.com/b9JjLh7.gif)
+<!-- endtab -->
+<!-- tab J-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 米斯特汀(Tein)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 伊莉雅(Ria)-->
+[![]()]()
+<!-- endtab -->
+{% endtabs %}
+<!-- endtab -->
+
+<!-- tab 模組預覽-->
+{% tabs 模組預覽 %}
+<!-- tab 李世河(Seha)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 李雪菲(Seulbi)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 徐維莉(Yuri)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab J-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 米斯特汀(Tein)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 伊莉雅(Ria)-->
+[![]()]()
+<!-- endtab -->
+{% endtabs %}
+<!-- endtab -->
+
 <!-- tab 宣傳影片-->
-{%youtube U %}
+{%youtube  %}
 <!-- endtab -->
 {% endtabs %}
 <!-- endtab -->
 
 <!-- tab 紅狼小隊-->
 {% tabs 紅狼小隊立繪 %}
+
+<!-- tab 一般立繪-->
+{% tabs 一般立繪 %}
 <!-- tab 納塔(Nata)-->
 [![]()]()
 <!-- endtab -->
@@ -146,7 +202,53 @@ description: "第一套超凡時裝(Ethereal Costume)"
 <!-- endtab -->
 <!-- tab 特莉絲(Triss)-->
 [![]()]()
+{% endtabs %}
 <!-- endtab -->
+
+<!-- tab 特殊立繪-->
+{% tabs 特殊立繪 %}
+<!-- tab 納塔(Nata)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 蕾比雅(Levia)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 哈比(Harpy)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 緹娜(Tina)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 薇歐莉特(Violet)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 特莉絲(Triss)-->
+[![]()]()
+{% endtabs %}
+<!-- endtab -->
+
+<!-- tab 模組預覽-->
+{% tabs 模組預覽 %}
+<!-- tab 納塔(Nata)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 蕾比雅(Levia)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 哈比(Harpy)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 緹娜(Tina)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 薇歐莉特(Violet)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 特莉絲(Triss)-->
+[![]()]()
+{% endtabs %}
+<!-- endtab -->
+
 <!-- tab 宣傳影片-->
 {%youtube  %}
 <!-- endtab -->
@@ -235,6 +337,9 @@ description: "第一套超凡時裝(Ethereal Costume)"
 
 <!-- tab 嚙鼠小隊-->
 {% tabs 嚙鼠小隊立繪 %}
+
+<!-- tab 一般立繪-->
+{% tabs 一般立繪 %}
 <!-- tab 未來(Mirae)-->
 [![]()]()
 <!-- endtab -->
@@ -249,7 +354,50 @@ description: "第一套超凡時裝(Ethereal Costume)"
 <!-- endtab -->	
 <!-- tab 愛里(Aeri)-->
 [![]()]()
-<!-- endtab -->		
+<!-- endtab -->	
+{% endtabs %}
+<!-- endtab -->	
+
+<!-- tab 特殊立繪-->
+{% tabs 特殊立繪 %}
+<!-- tab 未來(Mirae)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 徹斯(Chulsoo)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 銀河(Eunha)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 露西(Lucy)-->
+[![]()]()
+<!-- endtab -->	
+<!-- tab 愛里(Aeri)-->
+[![]()]()
+<!-- endtab -->	
+{% endtabs %}
+<!-- endtab -->	
+
+<!-- tab 模組預覽-->
+{% tabs 模組預覽 %}
+<!-- tab 未來(Mirae)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 徹斯(Chulsoo)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 銀河(Eunha)-->
+[![]()]()
+<!-- endtab -->
+<!-- tab 露西(Lucy)-->
+[![]()]()
+<!-- endtab -->	
+<!-- tab 愛里(Aeri)-->
+[![]()]()
+<!-- endtab -->	
+{% endtabs %}
+<!-- endtab -->	
+
 <!-- tab 宣傳影片-->
 {%youtube  %}
 <!-- endtab -->
