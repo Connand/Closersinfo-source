@@ -62,13 +62,13 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 
 ## 入場需消耗 {% inlineImg https://i.imgur.com/OR1sFob.png 40px %}{% inlineImg https://i.imgur.com/2utgJj6.png 40px %}
 
-|副本|等級|建議戰力|人數|關卡限制|稀有掉落
+|副本|等級|建議戰力|人數|固定掉落|稀有掉落
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|{% inlineImg https://i.imgur.com/acS6rsI.png 40px %}**極限程式：鐵血王曼提克爾**|95| 4.5億 | 1-4 人|<font color=#ff0000> **死亡不重製冷卻** </font>|{% inlineImg https://i.imgur.com/bagH6Pz.png 40px %}{% inlineImg https://i.imgur.com/eObKU3O.png 40px %}{% inlineImg https://i.imgur.com/BZwI1OJ.png 40px %}{% inlineImg https://i.imgur.com/L7klz9j.png 40px %}**<font color=red>完美</font>**{% inlineImg https://i.imgur.com/L7klz9j.png 40px %}{% inlineImg https://i.imgur.com/YxPS0Ol.png 40px %}**<font color=red>輝煌</font>**{% inlineImg /img/gear/count_D/HQ_155423_RANDOMBOX.PNG 40px %}
+|{% inlineImg https://i.imgur.com/acS6rsI.png 40px %}**極限程式：鐵血王曼提克爾**|95| 4.5億 | 1-4 人|{% inlineImg https://i.imgur.com/406ratA.png 40px %} 1~4 **<font color=red>不可交易</font>**<br>{% inlineImg https://i.imgur.com/406ratA.png 40px %} x1 **<font color=red>可交易</font>**|{% inlineImg https://i.imgur.com/bagH6Pz.png 40px %}{% inlineImg https://i.imgur.com/eObKU3O.png 40px %}{% inlineImg https://i.imgur.com/BZwI1OJ.png 40px %}<br>{% inlineImg https://i.imgur.com/L7klz9j.png 40px %}**<font color=red>完美</font>**{% inlineImg https://i.imgur.com/L7klz9j.png 40px %}{% inlineImg https://i.imgur.com/YxPS0Ol.png 40px %}**<font color=red>輝煌</font>**{% inlineImg /img/gear/count_D/HQ_155423_RANDOMBOX.PNG 40px %}
 
-|副本|等級|建議戰力|人數|關卡限制|稀有掉落
+|副本|等級|建議戰力|人數|固定掉落|稀有掉落
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|{% inlineImg https://i.imgur.com/3FV9pDB.png 40px %}**極限程式：黃金王瑪門**|95| 4.5億 | 1-4 人|<font color=#ff0000> **死亡不重製冷卻** </font>|{% inlineImg https://i.imgur.com/bH5ZIFA.png 40px %}{% inlineImg https://i.imgur.com/LviUgZf.png 40px %}{% inlineImg https://i.imgur.com/PpdjHSO.png 40px %}**<font color=red>完美</font>**{% inlineImg https://i.imgur.com/PpdjHSO.png 40px %}{% inlineImg https://i.imgur.com/YxPS0Ol.png 40px %}**<font color=red>輝煌</font>**{% inlineImg /img/gear/count_D/HQ_155423_RANDOMBOX.PNG 40px %}
+|{% inlineImg https://i.imgur.com/3FV9pDB.png 40px %}**極限程式：黃金王瑪門**|95| 4.5億 | 1-4 人|{% inlineImg https://i.imgur.com/406ratA.png 40px %} 1~4 **<font color=red>不可交易</font>**<br>{% inlineImg https://i.imgur.com/406ratA.png 40px %} x1 **<font color=red>可交易</font>**|{% inlineImg https://i.imgur.com/bH5ZIFA.png 40px %}{% inlineImg https://i.imgur.com/LviUgZf.png 40px %}{% inlineImg https://i.imgur.com/PpdjHSO.png 40px %}**<font color=red>完美</font>**{% inlineImg https://i.imgur.com/PpdjHSO.png 40px %}{% inlineImg https://i.imgur.com/YxPS0Ol.png 40px %}**<font color=red>輝煌</font>**{% inlineImg /img/gear/count_D/HQ_155423_RANDOMBOX.PNG 40px %}
 
 
 
