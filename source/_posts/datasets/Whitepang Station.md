@@ -135,8 +135,8 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 
 |種類|效果|
 |:-:|:-|
-|**曼提克爾的**<br>{% inlineImg https://i.imgur.com/bagH6Pz.png 48px %}| - |
-|**瑪門的**<br>{% inlineImg https://i.imgur.com/bH5ZIFA.png 48px %}| - |
+|**曼提克爾鐵血雷射砲**<br>{% inlineImg https://i.imgur.com/bagH6Pz.png 48px %}|獲得[光輝]增益。命中時造成 物理/魔法攻擊力100,000% 。冷卻時間 30 秒。|
+|**火焰王的黃金三神器**<br>{% inlineImg https://i.imgur.com/bH5ZIFA.png 48px %}|火焰王的黃金三角 10 級：獲得【燃燒】減益效果。擊中時會對目標觸發隨機效果。冷卻時間 10 秒。<br>效果一：1200億固定傷害<br>效果二：400億固定傷害，10秒內暴擊傷害抗性降低300%<br>效果三：800億固定傷害，10秒內所受傷害增加50%|
 
 > ### 製作與升級材料需求
 
@@ -164,7 +164,8 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 
 |晶片| {% inlineImg https://i.imgur.com/bRFx7v6.png 48px %} | {% inlineImg https://i.imgur.com/XSUcWuc.png 48px %} | {% inlineImg https://i.imgur.com/uUaELFR.png 48px %} | -|
 |:-:|:-:|:-:|:-:|:-:|
-|{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|-|- 個|- 個|- 個|
+|{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|100,000,000|4000 個|4000 個|50 個|
+|**<font color=red>完美</font>**{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|700,000,000|-|-|350 個|
 
 <p>　</p>
 
@@ -183,16 +184,16 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 
 |晶片|效果|
 |:-:|:-|
-|{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|-
+|{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|
 
 超頻額外能力
 
 |晶片|額外能力所需超頻等級|效果|
 |:-:|:-:|:-|
-|白色<br>{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}|15| **[唯一]處於[光輝]狀態時，造成傷害增加15%** -
-|紅色<br>{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|15| **[唯一]處於[燃燒]狀態時，造成傷害增加15%** -
-|**<font color=red>完美</font>白色**<br>{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}|-| **[唯一]處於[光輝]狀態時，造成傷害增加15%** -
-|**<font color=red>完美</font>紅色**<br>{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|-| **[唯一]處於[燃燒]狀態時，造成傷害增加15%** -
+|白色<br>{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}|15| **[唯一]處於[光輝]狀態時，造成傷害增加15%** 
+|紅色<br>{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|15| **[唯一]處於[燃燒]狀態時，造成傷害增加15%** 
+|**<font color=red>完美</font>白色**<br>{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}|-| **[唯一]處於[光輝]狀態時，造成傷害增加15%** 
+|**<font color=red>完美</font>紅色**<br>{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|-| **[唯一]處於[燃燒]狀態時，造成傷害增加15%** 
 
 
 
@@ -201,8 +202,8 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 
 |詞條 | 18村史詩 | 19村史詩 | L0 | L1 | L2 |20村 **<font color=red>史詩</font>** |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|攻擊力| 2900 | 3100  | 5000 | 5250 | 5500 | 6250 |
-|爆擊傷害| 435%  | 465%  | 600% | 625% | 650% | 725% |
+|攻擊力| 單傷2900<br>混傷2610 | 單傷3100<br>混傷2790  | 5000 | 5250 | 5500 | 6250 |
+|爆擊傷害| 單傷435%<br>混傷392%  | 單傷465%<br>混傷419%  | 600% | 625% | 650% | 725% |
 |3條件爆擊傷害| 58% | 62% | -% | -% | -% | -% |
 
 **強化解放能力**
@@ -280,8 +281,7 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 
 |飾品|{% inlineImg https://i.imgur.com/bRFx7v6.png 48px %}|漏洞塊|
 |:-:|:-:|:-:|
-|**<font color=red>能力</font>飾品**<br>{% inlineImg https://i.imgur.com/eObKU3O.png 48px %}|30,000,000|100{% inlineImg /img/gear/chromite/HQ_201521_QUEST.PNG 40px %}|
-|**<font color=red>能力</font>飾品**<br>{% inlineImg https://i.imgur.com/LviUgZf.png 48px %}{% inlineImg https://i.imgur.com/BZwI1OJ.png 48px %}|30,000,000|100{% inlineImg /img/gear/chromite/HQ_201520_QUEST.PNG 40px %}|
+|**<font color=red>能力</font>飾品**<br>{% inlineImg https://i.imgur.com/eObKU3O.png 48px %}{% inlineImg https://i.imgur.com/LviUgZf.png 48px %}{% inlineImg https://i.imgur.com/BZwI1OJ.png 48px %}|30,000,000|50{% inlineImg /img/gear/chromite/HQ_201520_QUEST.PNG 40px %}<br>5{% inlineImg /img/gear/chromite/HQ_201521_QUEST.PNG 40px %}|
 
 ## 飾品部位分布
 
@@ -306,7 +306,7 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 |圖片| {% inlineImg https://i.imgur.com/nxbxRHD.png 64px %} |
 |:-:|:-:|
 |名稱|**地球守護者**|
-|製作材料|-|
+|製作材料|200{% inlineImg /img/gear/chromite/HQ_201520_QUEST.PNG 40px %}<br>20{% inlineImg /img/gear/chromite/HQ_201521_QUEST.PNG 40px %}|
 |素質|物理/魔法暴擊傷害 200%<br>追加金幣40%<br>追加道具掉落率40%<br>追加PNA經驗值40%
 ---
 
