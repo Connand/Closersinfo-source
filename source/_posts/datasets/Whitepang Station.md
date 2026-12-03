@@ -22,7 +22,7 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 
 **新材料**
 + {% inlineImg https://i.imgur.com/ZOZBQtd.png 48px %} / {% inlineImg https://i.imgur.com/EE9CnGH.png 48px %}  裝備材料
-	> 透過 **必殺程式（野獸王曼提克爾 / 火焰王瑪門）** 獲得，每次額外獎勵固定獲得 / 個，用於模組的製作與超越
+	> 透過 **必殺程式（野獸王曼提克爾 / 火焰王瑪門）** 獲得，每日額外獎勵固定獲得 2 個，用於模組的製作與超越
 	> 交易限制：<font color=#ff0000> **不可共倉、不可交易** </font>
   + {% inlineImg https://i.imgur.com/406ratA.png 48px %}  紅裝材料
 	> 透過 **極限程式（鐵血王曼提克爾 / 黃金王瑪門）** 獲得，每次額外獎勵固定獲得 / 個，用於模組超越紅裝
@@ -132,10 +132,11 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 - 模組
   - 全保底約 16 天，全秘藥保底約 5 天
 
-|階段| 製作 | L5升級 | L10升級 | 總計 | <font color=red>史詩升級</font>|
+|材料| 製作 | L5升級 | L10升級 | 總計 | <font color=red>史詩升級</font>|
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|-|16|1|1|80|-|
-|-|-|-|-|-|500|
+|{% inlineImg https://i.imgur.com/ZOZBQtd.png 40px %}|16|1|1|80|-|
+|{% inlineImg https://i.imgur.com/EE9CnGH.png 40px %}|-|2|2|4|-|
+|{% inlineImg https://i.imgur.com/406ratA.png 40px %}|-|-|-|-|500|
 |**100%升級倍數**|-|28|36|{% inlineImg https://i.imgur.com/6qBUfOf.png 40px %} x64|-|
 
 - 護盾
@@ -144,12 +145,13 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 
 |階段| 製作 | T1升級 | T2升級 | 總計 | <font color=red>6件合計</font> |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|-|8|1|1|40|240|
+|{% inlineImg https://i.imgur.com/ZOZBQtd.png 40px %}|8|1|1|40|240|
+|{% inlineImg https://i.imgur.com/EE9CnGH.png 40px %}|-|1|1|2|12|
 |**100%升級倍數**|-|14|18|{% inlineImg https://i.imgur.com/6qBUfOf.png 40px %} x32|{% inlineImg https://i.imgur.com/6qBUfOf.png 40px %} x192|
 
 - 晶片
 
-|晶片| {% inlineImg https://i.imgur.com/bRFx7v6.png 48px %} | {% inlineImg https://i.imgur.com/XSUcWuc.png 48px %} | {% inlineImg https://i.imgur.com/uUaELFR.png 48px %} | -|
+|晶片| {% inlineImg https://i.imgur.com/bRFx7v6.png 48px %} | {% inlineImg https://i.imgur.com/XSUcWuc.png 48px %} | {% inlineImg https://i.imgur.com/uUaELFR.png 48px %} | {% inlineImg https://i.imgur.com/406ratA.png 40px %} |
 |:-:|:-:|:-:|:-:|:-:|
 |{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|100,000,000|4000 個|4000 個|50 個|
 |**<font color=red>完美</font>**{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|700,000,000|-|-|350 個|
@@ -171,7 +173,7 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 
 |晶片|效果|
 |:-:|:-|
-|{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|
+|{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|物理/魔法暴擊傷害 +10%|
 
 超頻額外能力
 
@@ -266,9 +268,9 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 
 ## 製作材料
 
-|飾品|{% inlineImg https://i.imgur.com/bRFx7v6.png 48px %}|漏洞塊|
+|飾品|{% inlineImg https://i.imgur.com/ZOZBQtd.png 40px %}|{% inlineImg https://i.imgur.com/EE9CnGH.png 40px %}
 |:-:|:-:|:-:|
-|**<font color=red>能力</font>飾品**<br>{% inlineImg https://i.imgur.com/eObKU3O.png 48px %}{% inlineImg https://i.imgur.com/LviUgZf.png 48px %}{% inlineImg https://i.imgur.com/BZwI1OJ.png 48px %}|30,000,000|50{% inlineImg /img/gear/chromite/HQ_201520_QUEST.PNG 40px %}<br>5{% inlineImg /img/gear/chromite/HQ_201521_QUEST.PNG 40px %}|
+|**<font color=red>能力</font>飾品**<br>{% inlineImg https://i.imgur.com/eObKU3O.png 48px %}{% inlineImg https://i.imgur.com/LviUgZf.png 48px %}{% inlineImg https://i.imgur.com/BZwI1OJ.png 48px %}|50|5|
 
 ## 飾品部位分布
 
@@ -289,11 +291,10 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 
 > # 稱號
 
-
 |圖片| {% inlineImg https://i.imgur.com/nxbxRHD.png 64px %} |
 |:-:|:-:|
 |名稱|**地球守護者**|
-|製作材料|200{% inlineImg /img/gear/chromite/HQ_201520_QUEST.PNG 40px %}<br>20{% inlineImg /img/gear/chromite/HQ_201521_QUEST.PNG 40px %}|
+|製作材料|200{% inlineImg https://i.imgur.com/ZOZBQtd.png 40px %}<br>20{% inlineImg https://i.imgur.com/EE9CnGH.png 40px %}|
 |素質|物理/魔法暴擊傷害 200%<br>追加金幣40%<br>追加道具掉落率40%<br>追加PNA經驗值40%
 ---
 
