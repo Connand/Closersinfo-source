@@ -28,11 +28,11 @@ tags:
     - 特莉絲
     - 摩亞
 category: [時裝,超凡時裝]
-cover: https://i.imgur.com/W16whks.jpeg
+cover: https://i.imgur.com/GCcgqoi.jpeg
 description: "第一套超凡時裝(Ethereal Costume)"
 ---
 
-[![](https://i.imgur.com/W16whks.jpeg)](https://i.imgur.com/W16whks.jpeg)
+[![](https://i.imgur.com/GCcgqoi.jpeg)](https://i.imgur.com/GCcgqoi.jpeg)
 
 ---
 ## 虛無宇宙(暫譯)(Void the Universe)
@@ -74,8 +74,8 @@ description: "第一套超凡時裝(Ethereal Costume)"
 > ## 特殊功能
 - **啟動方式** ：完成十件套後，透過角色介面中的「**更改角色背景**」 -> 「**技能特效**」 -> 「 **虛無宇宙(暫譯)** 」
 - **觸發方式** ：使用{% inlineImg /img/common_skill/force_cancel.png 32px %} **強制阻斷**後，獲得{% inlineImg https://i.imgur.com/TyIvgRu.png 32px %} **月光填補虛空** 與 {% inlineImg https://i.imgur.com/P03NFTG.png 32px %} **星光穿透虛空**
-- {% inlineImg https://i.imgur.com/TyIvgRu.png 32px %} <strong>所羅門的庇護</strong>：每秒恢復 HP/MP 4%。持續 5 秒。
-- {% inlineImg https://i.imgur.com/P03NFTG.png 32px %} <strong>所羅門的疾風</strong>：移動速度(%) +5%。持續 30 秒。
+- {% inlineImg https://i.imgur.com/O1P15DF.png 32px %} <strong>月光填補虛空</strong>：每秒恢復 HP/MP 4%。持續 5 秒。
+- {% inlineImg https://i.imgur.com/O1P15DF.png 32px %} <strong>星光穿透虛空</strong>：移動速度(%) +5%。持續 30 秒。
 
 > ## 能力值對比
 |部位|輝煌時裝|超凡時裝
