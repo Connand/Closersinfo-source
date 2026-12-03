@@ -231,7 +231,8 @@ description: "晶片系統內容說明"
 |模組|{% inlineImg /img/chip/HQ_25_CHIP.PNG 35px %}<font color=#aa0>黃色</font><br>{% inlineImg /img/chip/HQ_1001_CHIP.PNG 35px %}<font class="rainbow-text">鉑金</font>|{% inlineImg /img/chip/HQ_35_CHIP.PNG 35px %}<font color=green>綠色</font><br>{% inlineImg /img/chip/HQ_1002_CHIP.PNG 35px %}<font class="rainbow-text">鉑金</font>|{% inlineImg /img/chip/HQ_55_CHIP.PNG 35px %}<font color=black>黑色</font><br>{% inlineImg /img/chip/HQ_3009_CHIP.PNG 35px %}<font class="rainbow-text">鉑金</font>
 |護盾|{% inlineImg /img/chip/HQ_25_CHIP.PNG 35px %}<font color=#aa0>黃色</font><br>{% inlineImg /img/chip/HQ_1001_CHIP.PNG 35px %}<font class="rainbow-text">鉑金</font>|{% inlineImg /img/chip/HQ_35_CHIP.PNG 35px %}<font color=green>綠色</font><br>{% inlineImg /img/chip/HQ_1002_CHIP.PNG 35px %}<font class="rainbow-text">鉑金</font>|{% inlineImg /img/chip/HQ_55_CHIP.PNG 35px %}<font color=black>黑色</font><br>{% inlineImg /img/chip/HQ_3009_CHIP.PNG 35px %}<font class="rainbow-text">鉑金</font>
 |接收器<br><font color=red>也可使用<br>{% inlineImg /img/chip/chip_spd.png 35px %}攻速晶片x3</font>|{% inlineImg /img/chip/HQ_25_CHIP.PNG 35px %}<font color=#aa0>黃色</font><br>{% inlineImg /img/chip/HQ_55_CHIP.PNG 35px %}<font color=black>黑色</font><br>{% inlineImg /img/chip/HQ_45_CHIP.PNG 35px %}<font color=purple>紫色</font>|{% inlineImg /img/chip/HQ_35_CHIP.PNG 35px %}<font color=green>綠色</font><br>{% inlineImg /img/chip/HQ_55_CHIP.PNG 35px %}<font color=black>黑色</font><br>{% inlineImg /img/chip/HQ_45_CHIP.PNG 35px %}<font color=purple>紫色</font>|{% inlineImg /img/chip/HQ_55_CHIP.PNG 35px %}<font color=black>黑色</font><br>{% inlineImg /img/chip/HQ_45_CHIP.PNG 35px %}<font color=purple>紫色</font><br>{% inlineImg /img/chip/HQ_605_NEW_CHIP.PNG 35px %}<font color=#888>白色</font>
-|磁片|{% inlineImg https://i.imgur.com/kd7G7RI.png 35px %}或{% inlineImg https://i.imgur.com/wzV1V0h.png 35px %}<br><font color=red>下位替代<br></font>{% inlineImg https://i.imgur.com/Y9em2ZF.png 35px %}或{% inlineImg https://i.imgur.com/rPtjoaF.png 35px %}|{% inlineImg https://i.imgur.com/kd7G7RI.png 35px %}或{% inlineImg https://i.imgur.com/wzV1V0h.png 35px %}<br><font color=red>下位替代<br></font>{% inlineImg https://i.imgur.com/Y9em2ZF.png 35px %}或{% inlineImg https://i.imgur.com/rPtjoaF.png 35px %}|{% inlineImg https://i.imgur.com/kd7G7RI.png 35px %或}{% inlineImg https://i.imgur.com/wzV1V0h.png 35px %}<br><font color=red>下位替代<br></font>{% inlineImg https://i.imgur.com/Y9em2ZF.png 35px %}或{% inlineImg https://i.imgur.com/rPtjoaF.png 35px %}
+|磁片|{% inlineImg https://i.imgur.com/DV3SFn3.png 35px %}<font color=red>**完美**</font>{% inlineImg https://i.imgur.com/DV3SFn3.png 35px %}<br><font color=red>下位替代</font><br>{% inlineImg https://i.imgur.com/kd7G7RI.png 35px %}{% inlineImg https://i.imgur.com/wzV1V0h.png 35px %}<br>或<br>{% inlineImg https://i.imgur.com/Y9em2ZF.png 35px %}{% inlineImg https://i.imgur.com/rPtjoaF.png 35px %}|{% inlineImg https://i.imgur.com/DV3SFn3.png 35px %}<font color=red>**完美**</font>{% inlineImg https://i.imgur.com/DV3SFn3.png 35px %}<br><font color=red>下位替代</font><br>{% inlineImg https://i.imgur.com/kd7G7RI.png 35px %}{% inlineImg https://i.imgur.com/wzV1V0h.png 35px %}<br>或<br>{% inlineImg https://i.imgur.com/Y9em2ZF.png 35px %}{% inlineImg https://i.imgur.com/rPtjoaF.png 35px %}|{% inlineImg https://i.imgur.com/DV3SFn3.png 35px %}<font color=red>**完美**</font>{% inlineImg https://i.imgur.com/DV3SFn3.png 35px %}<br><font color=red>下位替代</font><br>{% inlineImg https://i.imgur.com/kd7G7RI.png 35px %}{% inlineImg https://i.imgur.com/wzV1V0h.png 35px %}<br>或<br>{% inlineImg https://i.imgur.com/Y9em2ZF.png 35px %}{% inlineImg https://i.imgur.com/rPtjoaF.png 35px %}
+
 
 ---
 
@@ -270,6 +271,7 @@ description: "晶片系統內容說明"
 |方法8：|{% inlineImg /img/gear/chromite/HQ_201520_QUEST.PNG 40px %}X1+{% inlineImg /img/gear/chromite/HQ_201521_QUEST.PNG 40px %}x1|250,000
 |方法9：|{% inlineImg https://i.imgur.com/W6oH39M.png 48px %}x1|250,000
 |方法10：|{% inlineImg https://i.imgur.com/FSSeJgA.png 48px %}x1|250,000
+|方法11：| {% inlineImg https://i.imgur.com/ZOZBQtd.png 48px %}x1|250,000
 
 |{% inlineImg /img/chip/chip_overclock.png 48px %}超頻晶片|材料|{% inlineImg https://i.imgur.com/bRFx7v6.png 44px %}
 |:-:|:-:|:-:
@@ -282,6 +284,7 @@ description: "晶片系統內容說明"
 |方法7：|{% inlineImg https://i.imgur.com/W6oH39M.png 48px %}x1|2,000,000
 |方法8：|{% inlineImg /img/gear/paradise2/HQ_201542_RESOURCE.PNG 48px %}x1|2,000,000
 |方法9：|{% inlineImg https://i.imgur.com/Kg50QrG.png 48px %}x1|2,000,000
+|方法9：|{% inlineImg https://i.imgur.com/406ratA.png 48px %}x1|2,000,000
 
 <!-- endtab -->
 
@@ -372,6 +375,12 @@ description: "晶片系統內容說明"
 |<font color=red>完美</font><font color=purple>紫色</font><br>{% inlineImg https://i.imgur.com/MmZ5aXH.png 48px %}|700,000,000|-|-|350
 |<font color=green>綠色</font><br>{% inlineImg https://i.imgur.com/gb7JoZa.png 48px %}|200,000,000|8000|8000|100
 |<font color=red>完美</font><font color=green>綠色</font><br>{% inlineImg https://i.imgur.com/gb7JoZa.png 48px %}|1,400,000,000|-|-|700
+
+|晶片| {% inlineImg https://i.imgur.com/bRFx7v6.png 48px %} | {% inlineImg https://i.imgur.com/XSUcWuc.png 48px %} | {% inlineImg https://i.imgur.com/uUaELFR.png 48px %} | {% inlineImg https://i.imgur.com/406ratA.png 40px %} |
+|:-:|:-:|:-:|:-:|:-:|
+|{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|100,000,000|4000 個|4000 個|50 個|
+|**<font color=red>完美</font>**{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|700,000,000|-|-|350 個|
+
 
 <!-- endtab -->
 {% endtabs %}
@@ -620,6 +629,31 @@ description: "晶片系統內容說明"
 |<font color=red>完美</font><font color=purple>紫色</font><br>{% inlineImg https://i.imgur.com/MmZ5aXH.png 48px %}|0|<font color=red>[唯一]</font>處於負面效果[黑暗]時物理/魔法攻擊+500
 |<font color=green>綠色</font><br>{% inlineImg https://i.imgur.com/gb7JoZa.png 48px %}|0|-
 |<font color=red>完美</font><font color=green>綠色</font><br>{% inlineImg https://i.imgur.com/gb7JoZa.png 48px %}|0|-
+
+<!-- endtab -->
+
+<!-- tab 白牙號車站-->
+
+基礎能力
+
+|晶片|可裝備部位|效果|
+|:-:|:-:|:-:|
+|<font color=#888>白色</font>{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}|護盾、接收器、模組|物理/魔法暴擊傷害 +10%|
+|<font color=red>紅色</font>{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|護盾、接收器、模組|物理/魔法暴擊傷害 +10%|
+|<font color=red>完美</font><font color=#888>白色</font>{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}|護盾、接收器、模組|物理/魔法暴擊傷害 +21%|
+|<font color=red>完美</font><font color=red>紅色</font>{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|護盾、接收器、模組|物理/魔法暴擊傷害 +21%|
+
+超頻額外能力
+
+|晶片|額外能力所需超頻等級|效果|
+|:-:|:-:|:-|
+|白色<br>{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}|15| **[唯一]處於[光輝]狀態時，造成傷害增加15%** 
+|紅色<br>{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|15| **[唯一]處於[燒傷]狀態時，造成傷害增加15%** 
+|**<font color=red>完美</font>白色**<br>{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}|-| **[唯一]處於[光輝]狀態時，造成傷害增加15%** 
+|**<font color=red>完美</font>紅色**<br>{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|-| **[唯一]處於[燒傷]狀態時，造成傷害增加15%** 
+
+- **<font color=red>[光輝]</font>受到傷害減少 30%**
+- **<font color=red>[燒傷]</font>每秒 HP 減少 2%（不疊加）**
 
 <!-- endtab -->
 

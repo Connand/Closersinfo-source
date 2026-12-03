@@ -47,7 +47,7 @@ description: "第一套超凡時裝(Ethereal Costume)"
 十件套可啟動:特殊立繪(L2D)、語音、技能特效(強制阻斷)
 **特殊立繪(L2D)可套用於左下角人物頭像中、可由設定中做開關**
 ![](https://i.imgur.com/gxJLnoT.gif)
-十件套部位：髮型、上衣、下衣、手套、鞋子、{% label 帽子 green %}、{% label 臉中 green %}、{% label 背部 green %}、{% label 瞳孔 green %}
+十件套部位：武器、髮型、上衣、下衣、手套、鞋子、{% label 帽子 green %}、{% label 臉中 green %}、{% label 背部 green %}、{% label 瞳孔 green %}
 <!-- tab 特殊編制-->
 {% tabs 特殊編制 %}
 <!-- tab 入場外觀框-->
@@ -99,8 +99,21 @@ description: "第一套超凡時裝(Ethereal Costume)"
 ## 獲取方法
 獲取地點由新增的轉換器中取得，價格高於一般轉換器，累計最高數量為400抽
 ![](https://i.imgur.com/DXY33m5.png)
-可獲得 **[隊伍零件兌換券]** <font color=red>僅可使用該隊伍的角色</font>
+可獲得 **[隊伍零件兌換券]** {% inlineImg https://i.imgur.com/p5wTeM9.png 64px %}<font color=red>僅可以該隊伍的角色開啟</font>
 左六為個別角色單獨使用 **<font color=red>右四為全體角色共用</font>**
+
+## 分解獎勵
+- 分解該時裝部位可獲得以下材料
+|部位|{% inlineImg https://i.imgur.com/u5tNMQd.png 48px %}|{% inlineImg /img/chip/chip_origin.png 48px %}
+|:-:|:-:|:-:|
+|武器、髮型、上衣、下衣、手套、鞋子|40|1|
+|帽子 、臉中 、背部 、瞳孔|200|1|
+- 分解材料可兌換以下道具
+|道具|{% inlineImg https://i.imgur.com/u5tNMQd.png 48px %}|製作限制
+|:-:|:-:|:-:|
+|{% inlineImg https://i.imgur.com/lZQWUsW.png 40px %} x1|2|不限次數
+|{% inlineImg https://i.imgur.com/jhHVfon.png 40px %} x1|40|不限次數
+
 
 {% tabs 類型 %}
 

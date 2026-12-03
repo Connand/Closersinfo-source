@@ -22,7 +22,7 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 
 **新材料**
 + {% inlineImg https://i.imgur.com/ZOZBQtd.png 48px %} / {% inlineImg https://i.imgur.com/EE9CnGH.png 48px %}  裝備材料
-	> 透過 **必殺程式（野獸王曼提克爾 / 火焰王瑪門）** 獲得，每日額外獎勵固定獲得 2 個，用於模組的製作與超越
+	> 透過 **必殺程式（野獸王曼提克爾 / 火焰王瑪門）** 獲得，每日獎勵固定獲得 2 個，用於模組與護盾的製作與超越
 	> 交易限制：<font color=#ff0000> **不可共倉、不可交易** </font>
   + {% inlineImg https://i.imgur.com/406ratA.png 48px %}  紅裝材料
 	> 透過 **極限程式（鐵血王曼提克爾 / 黃金王瑪門）** 獲得，每次額外獎勵固定獲得 1~4 個，用於模組超越紅裝
@@ -123,11 +123,11 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 |種類|效果|
 |:-:|:-|
 |**曼提克爾鐵血雷射砲**<br>{% inlineImg https://i.imgur.com/bagH6Pz.png 48px %}|獲得[光輝]增益。命中時造成 物理/魔法攻擊力100,000% 。冷卻時間 30 秒。|
-|**火焰王的黃金三神器**<br>{% inlineImg https://i.imgur.com/bH5ZIFA.png 48px %}|火焰王的黃金三角 10 級：獲得【燃燒】減益效果。擊中時會對目標觸發隨機效果。冷卻時間 10 秒。<br>效果一：1200億固定傷害<br>效果二：400億固定傷害，10秒內暴擊傷害抗性降低300%<br>效果三：800億固定傷害，10秒內所受傷害增加50%|
+|**火焰王的黃金三神器**<br>{% inlineImg https://i.imgur.com/bH5ZIFA.png 48px %}|火焰王的黃金三角 10 級：獲得【燒傷】減益效果。擊中時會對目標觸發隨機效果。冷卻時間 10 秒。<br>效果一：1200億固定傷害<br>效果二：400億固定傷害，10秒內暴擊傷害抗性降低300%<br>效果三：800億固定傷害，10秒內所受傷害增加50%|
 
 > ### 製作與升級材料需求
 
-- **100%升級倍數** ：代表所需漏洞塊數量，或者所需 {% inlineImg https://i.imgur.com/6qBUfOf.png 40px %} 的數量。
+- **100%升級倍數** ：代表{% inlineImg https://i.imgur.com/ZOZBQtd.png 40px %}或者{% inlineImg https://i.imgur.com/6qBUfOf.png 40px %} 的數量。
 
 - 模組
   - 全保底約 20 天，全秘藥保底約 5 天
@@ -174,15 +174,16 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 |晶片|效果|
 |:-:|:-|
 |{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|物理/魔法暴擊傷害 +10%|
+|**<font color=red>完美</font>**{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|物理/魔法暴擊傷害 +21%|
 
 超頻額外能力
 
 |晶片|額外能力所需超頻等級|效果|
 |:-:|:-:|:-|
 |白色<br>{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}|15| **[唯一]處於[光輝]狀態時，造成傷害增加15%** 
-|紅色<br>{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|15| **[唯一]處於[燃燒]狀態時，造成傷害增加15%** 
+|紅色<br>{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|15| **[唯一]處於[燒傷]狀態時，造成傷害增加15%** 
 |**<font color=red>完美</font>白色**<br>{% inlineImg https://i.imgur.com/L7klz9j.png 48px %}|-| **[唯一]處於[光輝]狀態時，造成傷害增加15%** 
-|**<font color=red>完美</font>紅色**<br>{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|-| **[唯一]處於[燃燒]狀態時，造成傷害增加15%** 
+|**<font color=red>完美</font>紅色**<br>{% inlineImg https://i.imgur.com/PpdjHSO.png 48px %}|-| **[唯一]處於[燒傷]狀態時，造成傷害增加15%** 
 
 
 

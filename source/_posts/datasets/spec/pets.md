@@ -525,7 +525,7 @@ description: "重點寵物能力資料"
 <!-- endtab -->
 
 <!-- tab <img class="inline-img" src="https://i.imgur.com/3FV9pDB.png" style="height:32px">業火型-->
-1. {% inlineImg 48px %}**<迷你菲尼克斯>**
+1. {% inlineImg https://i.imgur.com/zAo1ef0.png 48px %}**<迷你菲尼克斯>**
 
 <div class="altop">
 
@@ -551,7 +551,7 @@ description: "重點寵物能力資料"
 |道具自動使用欄位數量|-|-|1|2|3|4
 
 
-![]()
+![https://i.imgur.com/4oHlB30.png](https://i.imgur.com/4oHlB30.png)
 ---
 2. {% inlineImg https://i.imgur.com/asciy3F.png 48px %}**<迷你吉妲>**
 
