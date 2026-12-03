@@ -41,17 +41,41 @@ description: "第一套超凡時裝(Ethereal Costume)"
 虛無宇宙(暫譯)(Void the Universe)是基於閃耀之星、所羅門武裝、三位一體之輪、黃泉使者之上的能力時裝，其素質及能力等都高於輝煌時裝(Unique costume)，因此賦予新上位名稱超凡時裝(Ethereal Costume)。於[開發者日記中](https://www.naddic.co.kr/ko/game/cls/notice/detail?contentNo=1404)揭露其資訊
 
 [台版介紹網頁]()
-[立繪下載]()
+[立繪下載](https://landing.naddic.co.kr/Images/cms/happycode/20261201/1796118130331.zip)
 
 六件套可啟動:城鎮動作、副本動作、一般立繪
 十件套可啟動:特殊立繪(L2D)、語音、技能特效(強制阻斷)
 **特殊立繪(L2D)可套用於左下角人物頭像中、可由設定中做開關**
 ![](https://i.imgur.com/gxJLnoT.gif)
 十件套部位：髮型、上衣、下衣、手套、鞋子、{% label 帽子 green %}、{% label 臉中 green %}、{% label 背部 green %}、{% label 瞳孔 green %}
+<!-- tab 特殊編制-->
+{% tabs 特殊編制 %}
+<!-- tab 入場外觀框-->
+[![](https://i.imgur.com/BI0Vg2S.gif)](https://i.imgur.com/BI0Vg2S.gif)
+<!-- endtab -->
+<!-- tab 傷害字體-->
+[![](https://i.imgur.com/NhzuZeR.png)](https://i.imgur.com/NhzuZeR.png)
+<!-- endtab -->
+<!-- tab 連擊字體-->
+[![](https://i.imgur.com/QjHQXkC.png)](https://i.imgur.com/QjHQXkC.png)
+<!-- endtab -->
+<!-- tab 名字標籤-->
+[![](https://i.imgur.com/dJWLtOw.png)](https://i.imgur.com/dJWLtOw.png)
+<!-- endtab -->
+<!-- tab 稱號-->
+[![](https://i.imgur.com/eGI0sDe.png)](https://i.imgur.com/eGI0sDe.png)
+<!-- endtab -->
+<!-- tab 強制阻斷特效-->
+[![](https://i.imgur.com/0ZFGTzq.png)](https://i.imgur.com/0ZFGTzq.png)
+<!-- endtab -->
+{% endtabs %}
+<!-- endtab -->
 
 > ## 特殊功能
 - **啟動方式** ：完成十件套後，透過角色介面中的「**更改角色背景**」 -> 「**技能特效**」 -> 「 **虛無宇宙(暫譯)** 」
-- **觸發方式** ：/
+- **觸發方式** ：使用{% inlineImg /img/common_skill/force_cancel.png 32px %} **強制阻斷**後，獲得{% inlineImg https://i.imgur.com/TyIvgRu.png 32px %} **月光填補虛空** 與 {% inlineImg https://i.imgur.com/P03NFTG.png 32px %} **星光穿透虛空**
+- {% inlineImg https://i.imgur.com/TyIvgRu.png 32px %} <strong>所羅門的庇護</strong>：每秒恢復 HP/MP 4%。持續 5 秒。
+- {% inlineImg https://i.imgur.com/P03NFTG.png 32px %} <strong>所羅門的疾風</strong>：移動速度(%) +5%。持續 30 秒。
 
 > ## 能力值對比
 |部位|輝煌時裝|超凡時裝
@@ -78,7 +102,6 @@ description: "第一套超凡時裝(Ethereal Costume)"
 
 {% tabs 類型 %}
 <!-- tab 黑羊小隊-->
-~~還沒出 別看了~~
 {% tabs 黑羊小隊立繪 %}
 <!-- tab 李世河(Seha)-->
 [![]()]()
@@ -132,6 +155,9 @@ description: "第一套超凡時裝(Ethereal Costume)"
 
 <!-- tab 夜梟小隊-->
 {% tabs 夜梟小隊立繪 %}
+
+<!-- tab 一般立繪-->
+{% tabs 一般立繪 %}
 <!-- tab 沃爾夫姜(Wolfgang)-->
 [![](https://i.imgur.com/NqcgKeU.jpeg)](https://i.imgur.com/NqcgKeU.jpeg)
 <!-- endtab -->
@@ -140,7 +166,6 @@ description: "第一套超凡時裝(Ethereal Costume)"
 <!-- endtab -->
 <!-- tab 索瑪(Soma)-->
 [![](https://i.imgur.com/PA1Riop.jpeg)](https://i.imgur.com/PA1Riop.jpeg)
-[![](https://i.imgur.com/6svLMfI.gif)](https://i.imgur.com/6svLMfI.gif)
 <!-- endtab -->
 <!-- tab 白(Bai)-->
 [![](https://i.imgur.com/JW14l1E.jpeg)](https://i.imgur.com/JW14l1E.jpeg)
@@ -151,8 +176,59 @@ description: "第一套超凡時裝(Ethereal Costume)"
 <!-- tab 摩亞(Mois)-->
 [![](https://i.imgur.com/W16whks.jpeg)](https://i.imgur.com/W16whks.jpeg)
 <!-- endtab -->
+{% endtabs %}
+<!-- endtab -->
+
+<!-- tab 特殊立繪-->
+{% tabs 特殊立繪 %}
+<!-- tab 沃爾夫姜(Wolfgang)-->
+[![](https://i.imgur.com/L5jLMdI.gif)](https://i.imgur.com/L5jLMdI.gif)
+<!-- endtab -->
+<!-- tab 露娜(Luna)-->
+[![](https://i.imgur.com/qLGnvg2.gif)](https://i.imgur.com/qLGnvg2.gif)
+<!-- endtab -->
+<!-- tab 索瑪(Soma)-->
+[![](https://i.imgur.com/7ei6LWk.gif)](https://i.imgur.com/7ei6LWk.gif)
+<!-- endtab -->
+<!-- tab 白(Bai)-->
+[![](https://i.imgur.com/Ml1u9YS.gif)](https://i.imgur.com/Ml1u9YS.gif)
+<!-- endtab -->
+<!-- tab 賽特(Seth)-->
+[![](https://i.imgur.com/7kOqs00.gif)](https://i.imgur.com/7kOqs00.gif)
+<!-- endtab -->
+<!-- tab 摩亞(Mois)-->
+[![](https://i.imgur.com/jqVPEDn.gif)](https://i.imgur.com/jqVPEDn.gif)
+<!-- endtab -->
+{% endtabs %}
+<!-- endtab -->
+
+<!-- tab 模組預覽-->
+{% tabs 模組預覽 %}
+<!-- tab 沃爾夫姜(Wolfgang)-->
+[![](https://i.imgur.com/C5U63pT.png)](https://i.imgur.com/C5U63pT.png)
+<!-- endtab -->
+<!-- tab 露娜(Luna)-->
+[![](https://i.imgur.com/jPKhcLv.png)](https://i.imgur.com/jPKhcLv.png  )
+<!-- endtab -->
+<!-- tab 索瑪(Soma)-->
+[![](https://i.imgur.com/t3oRnXe.png)](https://i.imgur.com/t3oRnXe.png)
+<!-- endtab -->
+<!-- tab 白(Bai)-->
+[![](https://i.imgur.com/ptrgNU7.png)](https://i.imgur.com/ptrgNU7.png)
+<!-- endtab -->
+<!-- tab 賽特(Seth)-->
+[![](https://i.imgur.com/pHpW0hU.png)](https://i.imgur.com/pHpW0hU.png)
+<!-- endtab -->
+<!-- tab 摩亞(Mois)-->
+[![](https://i.imgur.com/4uXLTIy.png)](https://i.imgur.com/4uXLTIy.png)
+<!-- endtab -->
+{% endtabs %}
+<!-- endtab -->
+
 <!-- tab 宣傳影片-->
-{%youtube  %}
+{%youtube lxE1LsIIJP0 %}
+{%youtube gt5aJlDYoM %}
+{%youtube 1d0-lQ_jPGY %}
 <!-- endtab -->
 {% endtabs %}
 <!-- endtab -->

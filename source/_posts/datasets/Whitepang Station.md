@@ -14,7 +14,7 @@ description: " 離開地球前往太空的CLOSERS們，會有什麼樣的故事�
 {% hideToggle <font color=#ff0000><b>劇情簡介與PV</b></font> %}
 離開地球前往太空的CLOSERS們，會有什麼樣的故事在等著他們呢？
 
-{%youtube xJW_ZEd5sfM %}
+{%youtube E1ehljl3VTU %}
 {% endhideToggle %}
 
 <span> </span>
