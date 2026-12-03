@@ -284,22 +284,22 @@ description: "第一套超凡時裝(Ethereal Costume)"
 <!-- tab 特殊立繪-->
 {% tabs 特殊立繪 %}
 <!-- tab 沃爾夫姜(Wolfgang)-->
-[![](https://i.imgur.com/L5jLMdI.gif)](https://i.imgur.com/L5jLMdI.gif)
+[![](https://i.imgur.com/WcbtSpR.gif)](https://i.imgur.com/WcbtSpR.gif)
 <!-- endtab -->
 <!-- tab 露娜(Luna)-->
-[![](https://i.imgur.com/qLGnvg2.gif)](https://i.imgur.com/qLGnvg2.gif)
+[![](https://i.imgur.com/wQw1q55.gif)](https://i.imgur.com/wQw1q55.gif)
 <!-- endtab -->
 <!-- tab 索瑪(Soma)-->
-[![](https://i.imgur.com/7ei6LWk.gif)](https://i.imgur.com/7ei6LWk.gif)
+[![](https://i.imgur.com/RpJVGPv.gif)](https://i.imgur.com/RpJVGPv.gif)
 <!-- endtab -->
 <!-- tab 白(Bai)-->
-[![](https://i.imgur.com/Ml1u9YS.gif)](https://i.imgur.com/Ml1u9YS.gif)
+[![](https://i.imgur.com/2xjb1ah.gif)](https://i.imgur.com/2xjb1ah.gif)
 <!-- endtab -->
 <!-- tab 賽特(Seth)-->
-[![](https://i.imgur.com/7kOqs00.gif)](https://i.imgur.com/7kOqs00.gif)
+[![](https://i.imgur.com/IpAwLV4.gif)](https://i.imgur.com/IpAwLV4.gif)
 <!-- endtab -->
 <!-- tab 摩亞(Mois)-->
-[![](https://i.imgur.com/jqVPEDn.gif)](https://i.imgur.com/jqVPEDn.gif)
+[![](https://i.imgur.com/nDH6QfX.gif)](https://i.imgur.com/nDH6QfX.gif)
 <!-- endtab -->
 {% endtabs %}
 <!-- endtab -->
