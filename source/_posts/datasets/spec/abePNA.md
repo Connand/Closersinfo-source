@@ -40,7 +40,7 @@ description: "異形PNA系統介紹(Aberrant PNA)"
 |**霍德的和諧之風**<br>{% inlineImg /img/gear/paradise2/HQ_ICON_PNA_BOSS_HOD.PNG 48px %}| 使用 **[緊急閃避]** 後，60秒內超能爆發時傷害量增加 **5%(<font color=red>50%</font>)** 、攻擊速度增加 **1%(<font color=red>10%</font>)** 。 **[及時閃避]** 成功時， 7秒內效果增加2倍 |
 |**巴力被遮蔽的網膜**<br>{% inlineImg https://i.imgur.com/yzNHhDx.png 48px %}|獲得負面效果 **[黑暗]** ，終結技結束後對大範圍目標造成 **11(<font color=red>20</font>)** 億的等比例基礎值傷害。<br>註：非真實傷害，且受 **增傷/減傷/暴擊(含暴擊傷害抵抗)/條件** 影響。 <br>**[黑暗]：受到傷害增加 20%（不疊加）**。 |
 |**貝爾姬絲舞姬的庇護**<br>{% inlineImg https://i.imgur.com/BPhisnT.png 48px %}|攻擊目標時，獲得 **[舞者的祝福]** (最多60層)，累積最大層數時，物理/魔法攻擊力增加 **500(<font color=red>5000</font>)** ，持續15秒<br>累計 **兩次** 最大層數時，物理/魔法攻擊力額外增加 **2%(<font color=red>20%</font>)** ，持續30秒<br>在此效果持續期間，[舞者的祝福]無法疊加。|
-|**曼提克爾鐵血雷射砲**<br>{% inlineImg https://i.imgur.com/bagH6Pz.png 48px %}|獲得[光輝]增益。命中時造成 物理/魔法攻擊力 **55,000%(<font color=red>100,000%</font>)**  。冷卻時間 30 秒。|
+|**曼提克爾鐵血雷射砲**<br>{% inlineImg https://i.imgur.com/bagH6Pz.png 48px %}|獲得[光輝]增益。命中時造成 物理/魔法攻擊力 **55,000%(<font color=red>100,000%</font>)**  。冷卻時間 30 秒。<br>**[光輝]：受到傷害減少 20%（不疊加）**。|
 |**火焰王的黃金三神器**<br>{% inlineImg https://i.imgur.com/bH5ZIFA.png 48px %}|火焰王的黃金三角 10 級：獲得[燒傷]減益效果。擊中時會對目標觸發隨機效果。冷卻時間 10 秒。<br>效果一：**660(<font color=red>1200</font>)** 億固定傷害<br>效果二：**220(<font color=red>400</font>)** 億固定傷害，10秒內暴擊傷害抗性降低 **165%(<font color=red>300%</font>)**<br>效果三：**440(<font color=red>800</font>)** 億固定傷害，10秒內所受傷害增加 **27.5%(<font color=red>50%</font>)** <br> **[燒傷]：每秒 HP 減少 2%（不疊加）**。 |
 
 
