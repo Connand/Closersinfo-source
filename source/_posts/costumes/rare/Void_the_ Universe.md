@@ -74,6 +74,7 @@ description: "第一套超凡時裝(Ethereal Costume)"
 > ## 特殊功能
 - **啟動方式** ：完成十件套後，透過角色介面中的「**更改角色背景**」 -> 「**技能特效**」 -> 「 **虛無宇宙(暫譯)** 」
 - **觸發方式** ：使用{% inlineImg /img/common_skill/force_cancel.png 32px %} **強制阻斷**後，獲得{% inlineImg https://i.imgur.com/O1P15DF.png 32px %} **月光填補虛空** 與 {% inlineImg https://i.imgur.com/O1P15DF.png 32px %} **星光穿透虛空**
+- {% inlineImg /img/common_skill/force_cancel.png 32px %}  <strong>月光填補虛空</strong>：施放瞬間回復 HP/MP 20%
 - {% inlineImg https://i.imgur.com/O1P15DF.png 32px %} <strong>月光填補虛空</strong>：每秒恢復 HP/MP 4%。持續 5 秒。
 - {% inlineImg https://i.imgur.com/O1P15DF.png 32px %} <strong>星光穿透虛空</strong>：移動速度(%) +5%。持續 30 秒。
 
