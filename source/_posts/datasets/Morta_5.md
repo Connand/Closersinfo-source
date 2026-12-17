@@ -35,31 +35,31 @@ description: "Morta"
 > ## 莫爾塔精品店轉換器可獲得商品
 
 
-|角色|[極惡闇影](https://closersinfo.xyz/costumes/Outrage_Noir/)|[魅力小惡魔](https://closersinfo.xyz/costumes/nightmare/)|[暖和溫泉](https://closersinfo.xyz/costumes/hotspring/)|[純粹風格](https://closersinfo.xyz/costumes/basic-style/)|[博弈高手](https://closersinfo.xyz/costumes/mystic-shuffle/)|[角色專屬時裝](https://closersinfo.xyz/costumes/char-special/)|白色正裝|[辛強高中春秋裝](https://closersinfo.xyz/costumes/school-uniforms/)|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|李世河|O|O|O|O|O
-|李雪菲|O|O|O|O|O
+|角色|[聖誕夜小兔](https://closersinfo.xyz/costumes/Outrage_Noir/)|[火星宇航員](https://closersinfo.xyz/costumes/space/)|[誘惑小惡鬼](https://closersinfo.xyz/costumes/LittleDemon/)|[懶洋洋襯衫](https://closersinfo.xyz/costumes/morning/)|[度假牛仔](https://closersinfo.xyz/costumes/vacation_jeans/)|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|李世河|O||O|O|O
+|李雪菲|O||O|O|O
 |徐維莉|O|O|O|O|O
-|J|O|O|O|O|O
+|J|O||O|O|O
 |米斯特汀|O|O|O|O|O
 |納塔|O|O|O|O|O
-|蕾比雅|O|O|O|O|O
-|哈比|O|O|O|O|O
-|緹娜|O|O|O|O|O
-|薇歐莉特|O|O|O|O|O
-|沃爾夫姜|O|O|O|O|O
+|蕾比雅|O||O|O|O
+|哈比|O||O|O|O
+|緹娜|O||O|O|O
+|薇歐莉特|O||O|O|O
+|沃爾夫姜|O||O|O|O
 |露娜|O|O|O|O|O
-|索瑪|O|O|O|O|O
+|索瑪|O||O|O|O
 |白|O|O|O|O|O
-|賽特|O|O|O|O|O
-|金徹斯|O|O|O|O|O
-|未來|O|O|O|O|O
+|賽特|O||O|O|O
+|金徹斯|O||O|O|O
+|未來|O||O|O|O
 |銀河|O|O|O|O|O
-|露西|O|O|O|O||原初之夢
-|愛里|O|O|O|O||惡魔之夢
-|伊莉雅||O|O|O||黑曲巫女|O
-|特莉絲|||O|O|||O|O
-|摩亞|
+|露西|O||O|O|O|
+|愛里|O||O||O|
+|伊莉雅|O||O||O|
+|特莉絲|||O||O
+|摩亞|||||O|
 
 
 

@@ -170,22 +170,22 @@ description: "第一套超凡時裝(Ethereal Costume)"
 <!-- tab 模組預覽-->
 {% tabs 模組預覽 %}
 <!-- tab 李世河(Seha)-->
-[![]()]()
+[![](https://i.imgur.com/O9sxx2i.png)](https://i.imgur.com/O9sxx2i.png)
 <!-- endtab -->
 <!-- tab 李雪菲(Seulbi)-->
-[![]()]()
+[![](https://i.imgur.com/KNOckWn.png)](https://i.imgur.com/KNOckWn.png)
 <!-- endtab -->
 <!-- tab 徐維莉(Yuri)-->
-[![]()]()
+[![](https://i.imgur.com/7uO7wPt.png)](https://i.imgur.com/7uO7wPt.png)
 <!-- endtab -->
 <!-- tab J-->
-[![]()]()
+[![](https://i.imgur.com/GFH4pvs.png)](https://i.imgur.com/GFH4pvs.png)
 <!-- endtab -->
 <!-- tab 米斯特汀(Tein)-->
-[![]()]()
+[![](https://i.imgur.com/fdqYJfW.png)](https://i.imgur.com/fdqYJfW.png)
 <!-- endtab -->
 <!-- tab 伊莉雅(Ria)-->
-[![]()]()
+[![](https://i.imgur.com/bSqvS2h.png)](https://i.imgur.com/bSqvS2h.png)
 <!-- endtab -->
 {% endtabs %}
 <!-- endtab -->
