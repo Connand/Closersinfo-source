@@ -147,22 +147,22 @@ description: "第一套超凡時裝(Ethereal Costume)"
 <!-- tab 特殊立繪-->
 {% tabs 特殊立繪 %}
 <!-- tab 李世河(Seha)-->
-[![](https://i.imgur.com/5e832rN.gif)](https://i.imgur.com/5e832rN.gif)
+[![](https://i.imgur.com/gX8kbra.gif)](https://i.imgur.com/gX8kbra.gif)
 <!-- endtab -->
 <!-- tab 李雪菲(Seulbi)-->
-[![](https://i.imgur.com/8TSfSyB.gif)](https://i.imgur.com/8TSfSyB.gif)
+[![](https://i.imgur.com/SMj5d2k.gif)](https://i.imgur.com/SMj5d2k.gif)
 <!-- endtab -->
 <!-- tab 徐維莉(Yuri)-->
-[![](https://i.imgur.com/midoQa4.gif)](https://i.imgur.com/midoQa4.gif)
+[![](https://i.imgur.com/SaUh6Tt.gif)](https://i.imgur.com/SaUh6Tt.gif)
 <!-- endtab -->
 <!-- tab J-->
-[![](https://i.imgur.com/NT11Of1.gif)](https://i.imgur.com/NT11Of1.gif)
+[![](https://i.imgur.com/fyWbzsH.gif)](https://i.imgur.com/fyWbzsH.gif)
 <!-- endtab -->
 <!-- tab 米斯特汀(Tein)-->
-[![](https://i.imgur.com/BgNbuY1.gif)](https://i.imgur.com/BgNbuY1.gif)
+[![](https://i.imgur.com/tSiCW5Z.gif)](https://i.imgur.com/tSiCW5Z.gif)
 <!-- endtab -->
 <!-- tab 伊莉雅(Ria)-->
-[![](https://i.imgur.com/Ne3pg4s.gif)](https://i.imgur.com/Ne3pg4s.gif)
+[![](https://i.imgur.com/EDF3SI0.gif)](https://i.imgur.com/EDF3SI0.gif)
 <!-- endtab -->
 {% endtabs %}
 <!-- endtab -->
