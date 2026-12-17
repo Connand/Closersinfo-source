@@ -124,10 +124,10 @@ description: "第一套超凡時裝(Ethereal Costume)"
 <!-- tab 一般立繪-->
 {% tabs 一般立繪 %}
 <!-- tab 李世河(Seha)-->
-[![](https://i.imgur.com/d9OjadZ.jpeg)](https://i.imgur.com/d9OjadZ.jpeg)
+[![](https://i.imgur.com/bne80Mt.jpeg)](https://i.imgur.com/bne80Mt.jpeg)
 <!-- endtab -->
 <!-- tab 李雪菲(Seulbi)-->
-[![](https://i.imgur.com/Jk92Nxp.jpeg)](https://i.imgur.com/Jk92Nxp.jpeg)
+[![](https://i.imgur.com/33FABxj.jpeg)](https://i.imgur.com/33FABxj.jpeg)
 <!-- endtab -->
 <!-- tab 徐維莉(Yuri)-->
 [![](https://i.imgur.com/SFO8pHP.jpeg)](https://i.imgur.com/SFO8pHP.jpeg)
@@ -136,7 +136,7 @@ description: "第一套超凡時裝(Ethereal Costume)"
 [![](https://i.imgur.com/2PhDvdd.jpeg)](https://i.imgur.com/2PhDvdd.jpeg)
 <!-- endtab -->
 <!-- tab 米斯特汀(Tein)-->
-[![](https://i.imgur.com/RKuFbYq.jpeg)](https://i.imgur.com/RKuFbYq.jpeg)
+[![](https://i.imgur.com/RGaI5Xe.jpeg)](https://i.imgur.com/RGaI5Xe.jpeg    )
 <!-- endtab -->
 <!-- tab 伊莉雅(Ria)-->
 [![](https://i.imgur.com/dfpSbT5.jpeg)](https://i.imgur.com/dfpSbT5.jpeg)
@@ -147,22 +147,22 @@ description: "第一套超凡時裝(Ethereal Costume)"
 <!-- tab 特殊立繪-->
 {% tabs 特殊立繪 %}
 <!-- tab 李世河(Seha)-->
-[![]()]()
+[![](https://i.imgur.com/5e832rN.gif)](https://i.imgur.com/5e832rN.gif)
 <!-- endtab -->
 <!-- tab 李雪菲(Seulbi)-->
-[![]()]()
+[![](https://i.imgur.com/8TSfSyB.gif)](https://i.imgur.com/8TSfSyB.gif)
 <!-- endtab -->
 <!-- tab 徐維莉(Yuri)-->
-[![](https://i.imgur.com/b9JjLh7.gif)](https://i.imgur.com/b9JjLh7.gif)
+[![](https://i.imgur.com/midoQa4.gif)](https://i.imgur.com/midoQa4.gif)
 <!-- endtab -->
 <!-- tab J-->
-[![]()]()
+[![](https://i.imgur.com/NT11Of1.gif)](https://i.imgur.com/NT11Of1.gif)
 <!-- endtab -->
 <!-- tab 米斯特汀(Tein)-->
-[![]()]()
+[![](https://i.imgur.com/BgNbuY1.gif)](https://i.imgur.com/BgNbuY1.gif)
 <!-- endtab -->
 <!-- tab 伊莉雅(Ria)-->
-[![]()]()
+[![](https://i.imgur.com/Ne3pg4s.gif)](https://i.imgur.com/Ne3pg4s.gif)
 <!-- endtab -->
 {% endtabs %}
 <!-- endtab -->
@@ -191,7 +191,9 @@ description: "第一套超凡時裝(Ethereal Costume)"
 <!-- endtab -->
 
 <!-- tab 宣傳影片-->
-{%youtube  %}
+{%youtube RWc67awS_Z0 %}
+{%youtube y3hr4qdsPn4 %}
+{%youtube HtO9Jbae6cc %}
 <!-- endtab -->
 {% endtabs %}
 <!-- endtab -->
