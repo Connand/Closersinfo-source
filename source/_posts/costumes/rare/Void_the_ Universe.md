@@ -1,5 +1,5 @@
 ---
-title: 虛無宇宙(暫譯)(Void the Universe)
+title: 虛空宇宙(Void the Universe)
 date: 2026-12-03 15:09:00
 tags: 
     - 立繪時裝
@@ -38,14 +38,14 @@ description: "第一套超凡時裝(Ethereal Costume)"
 ## 虛無宇宙(暫譯)(Void the Universe)
 
 韓文：보이드 더 유니버스
-虛無宇宙(暫譯)(Void the Universe)是基於閃耀之星、所羅門武裝、三位一體之輪、黃泉使者之上的能力時裝，其素質及能力等都高於輝煌時裝(Unique costume)，因此賦予新上位名稱超凡時裝(Ethereal Costume)。於[開發者日記中](https://www.naddic.co.kr/ko/game/cls/notice/detail?contentNo=1404)揭露其資訊
+虛空宇宙(Void the Universe)是基於閃耀之星、所羅門武裝、三位一體之輪、黃泉使者之上的能力時裝，其素質及能力等都高於輝煌時裝(Unique costume)，因此賦予新上位名稱超凡時裝(Ethereal Costume)。於[開發者日記中](https://www.naddic.co.kr/ko/game/cls/notice/detail?contentNo=1404)揭露其資訊
 
 [台版介紹網頁]()
 [立繪下載](https://landing.naddic.co.kr/Images/cms/happycode/20261201/1796118130331.zip)
 
-六件套可啟動:城鎮動作、副本動作、一般立繪
-十件套可啟動:特殊立繪(L2D)、語音、技能特效(強制阻斷)
-**特殊立繪(L2D)可套用於左下角人物頭像中、可由設定中做開關**
+六件套可啟動:城鎮動作、戰鬥動作、一般立繪
+十件套可啟動:套裝能力值、極品立繪(L2D)、語音、技能特效(強制阻斷)
+**極品立繪(L2D)可套用於左下角人物頭像中、可由設定中做開關**
 ![](https://i.imgur.com/gxJLnoT.gif)
 十件套部位：武器、髮型、上衣、下衣、手套、鞋子、{% label 帽子 green %}、{% label 臉中 green %}、{% label 背部 green %}、{% label 瞳孔 green %}
 <!-- tab 特殊編制-->
@@ -72,7 +72,7 @@ description: "第一套超凡時裝(Ethereal Costume)"
 <!-- endtab -->
 
 > ## 特殊功能
-- **啟動方式** ：完成十件套後，透過角色介面中的「**更改角色背景**」 -> 「**技能特效**」 -> 「 **虛無宇宙(暫譯)** 」
+- **啟動方式** ：完成十件套後，透過角色介面中的「**更改角色背景**」 -> 「**技能特效**」 -> 「 **虛空宇宙** 」
 - **觸發方式** ：使用{% inlineImg /img/common_skill/force_cancel.png 32px %} **強制阻斷**後，獲得{% inlineImg https://i.imgur.com/O1P15DF.png 32px %} **月光填補虛空** 與 {% inlineImg https://i.imgur.com/O1P15DF.png 32px %} **星光穿透虛空**
 - {% inlineImg https://i.imgur.com/O1P15DF.png 32px %} <strong>月光填補虛空</strong>：施放瞬間回復 HP/MP 20%
 - {% inlineImg https://i.imgur.com/O1P15DF.png 32px %} <strong>月光填補虛空</strong>：每秒恢復 HP/MP 4%。持續 5 秒。
@@ -98,7 +98,7 @@ description: "第一套超凡時裝(Ethereal Costume)"
 |服裝店效果(10件)|追加獲得道具 +20%<br>移動速度 +5%<br>HP +1000<br>MP +300|追加獲得道具 +30%<br>移動速度 +5%<br>HP +3000<br>MP +1000
 
 ## 獲取方法
-獲取地點由新增的轉換器中取得，價格高於一般轉換器，累計最高數量為400抽
+獲取地點由新增的轉換器中取得，價格高於一般轉換器， 台版累計最高數量為 **<font color=red> 375 抽</font>** ，韓版為 **<font color=red> 400 抽</font>**
 ![](https://i.imgur.com/DXY33m5.png)
 可獲得 **[隊伍零件兌換券]** {% inlineImg https://i.imgur.com/p5wTeM9.png 64px %}<font color=red>僅可以該隊伍的角色開啟</font>
 左六為個別角色單獨使用 **<font color=red>右四為全體角色共用</font>**
@@ -144,8 +144,8 @@ description: "第一套超凡時裝(Ethereal Costume)"
 {% endtabs %}
 <!-- endtab -->
 
-<!-- tab 特殊立繪-->
-{% tabs 特殊立繪 %}
+<!-- tab 極品立繪-->
+{% tabs 極品立繪 %}
 <!-- tab 李世河(Seha)-->
 [![](https://i.imgur.com/gX8kbra.gif)](https://i.imgur.com/gX8kbra.gif)
 <!-- endtab -->
@@ -223,8 +223,8 @@ description: "第一套超凡時裝(Ethereal Costume)"
 {% endtabs %}
 <!-- endtab -->
 
-<!-- tab 特殊立繪-->
-{% tabs 特殊立繪 %}
+<!-- tab 極品立繪-->
+{% tabs 極品立繪 %}
 <!-- tab 納塔(Nata)-->
 [![]()]()
 <!-- endtab -->
@@ -299,8 +299,8 @@ description: "第一套超凡時裝(Ethereal Costume)"
 {% endtabs %}
 <!-- endtab -->
 
-<!-- tab 特殊立繪-->
-{% tabs 特殊立繪 %}
+<!-- tab 極品立繪-->
+{% tabs 極品立繪 %}
 <!-- tab 沃爾夫姜(Wolfgang)-->
 [![](https://i.imgur.com/WcbtSpR.gif)](https://i.imgur.com/WcbtSpR.gif)
 <!-- endtab -->
@@ -359,25 +359,25 @@ description: "第一套超凡時裝(Ethereal Costume)"
 <!-- tab 一般立繪-->
 {% tabs 一般立繪 %}
 <!-- tab 未來(Mirae)-->
-[![]()]()
+[![](https://i.imgur.com/jqdheaS.jpeg)](https://i.imgur.com/jqdheaS.jpeg)
 <!-- endtab -->
 <!-- tab 徹斯(Chulsoo)-->
-[![]()]()
+[![](https://i.imgur.com/R1miSSG.jpeg)](https://i.imgur.com/R1miSSG.jpeg)
 <!-- endtab -->
 <!-- tab 銀河(Eunha)-->
-[![]()]()
+[![](https://i.imgur.com/E4hANDK.jpeg)](https://i.imgur.com/E4hANDK.jpeg)
 <!-- endtab -->
 <!-- tab 露西(Lucy)-->
-[![](https://i.imgur.com/cr7BxyV.png)](https://i.imgur.com/cr7BxyV.png)
+[![](https://i.imgur.com/MpIwy7E.jpeg)](https://i.imgur.com/MpIwy7E.jpeg)
 <!-- endtab -->	
 <!-- tab 愛里(Aeri)-->
-[![]()]()
+[![](https://i.imgur.com/Ve4HJ10.jpeg)](https://i.imgur.com/Ve4HJ10.jpeg)
 <!-- endtab -->	
 {% endtabs %}
 <!-- endtab -->	
 
-<!-- tab 特殊立繪-->
-{% tabs 特殊立繪 %}
+<!-- tab 極品立繪-->
+{% tabs 極品立繪 %}
 <!-- tab 未來(Mirae)-->
 [![]()]()
 <!-- endtab -->
