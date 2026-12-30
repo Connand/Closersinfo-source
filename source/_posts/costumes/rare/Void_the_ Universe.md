@@ -192,8 +192,8 @@ description: "第一套超凡時裝(Ethereal Costume)"
 
 <!-- tab 宣傳影片-->
 {%youtube RWc67awS_Z0 %}
-{%youtube y3hr4qdsPn4 %}
 {%youtube HtO9Jbae6cc %}
+{%youtube y3hr4qdsPn4 %}
 <!-- endtab -->
 {% endtabs %}
 <!-- endtab -->
@@ -379,19 +379,19 @@ description: "第一套超凡時裝(Ethereal Costume)"
 <!-- tab 極品立繪-->
 {% tabs 極品立繪 %}
 <!-- tab 未來(Mirae)-->
-[![]()]()
+[![](https://i.imgur.com/x5rbFNn.gif)](https://i.imgur.com/x5rbFNn.gif)
 <!-- endtab -->
 <!-- tab 徹斯(Chulsoo)-->
-[![]()]()
+[![](https://i.imgur.com/t2zk31a.gif)](https://i.imgur.com/t2zk31a.gif)
 <!-- endtab -->
 <!-- tab 銀河(Eunha)-->
-[![]()]()
+[![](https://i.imgur.com/bpSW8B9.gif)](https://i.imgur.com/bpSW8B9.gif)
 <!-- endtab -->
 <!-- tab 露西(Lucy)-->
-[![]()]()
+[![](https://i.imgur.com/Sha8uS3.gif)](https://i.imgur.com/Sha8uS3.gif)
 <!-- endtab -->	
 <!-- tab 愛里(Aeri)-->
-[![]()]()
+[![](https://i.imgur.com/gWQDFdm.gif)](https://i.imgur.com/gWQDFdm.gif)
 <!-- endtab -->	
 {% endtabs %}
 <!-- endtab -->	
@@ -399,25 +399,27 @@ description: "第一套超凡時裝(Ethereal Costume)"
 <!-- tab 模組預覽-->
 {% tabs 模組預覽 %}
 <!-- tab 未來(Mirae)-->
-[![]()]()
+[![](https://i.imgur.com/zQfruof.png)](https://i.imgur.com/zQfruof.png)
 <!-- endtab -->
 <!-- tab 徹斯(Chulsoo)-->
-[![]()]()
+[![](https://i.imgur.com/w0vjxoX.png)](https://i.imgur.com/w0vjxoX.png)
 <!-- endtab -->
 <!-- tab 銀河(Eunha)-->
-[![]()]()
+[![](https://i.imgur.com/HV8Ug7T.png)](https://i.imgur.com/HV8Ug7T.png)
 <!-- endtab -->
 <!-- tab 露西(Lucy)-->
-[![]()]()
+[![](https://i.imgur.com/Xk71DDT.png)](https://i.imgur.com/Xk71DDT.png)
 <!-- endtab -->	
 <!-- tab 愛里(Aeri)-->
-[![]()]()
+[![](https://i.imgur.com/OCRjhmC.png)](https://i.imgur.com/OCRjhmC.png)
 <!-- endtab -->	
 {% endtabs %}
 <!-- endtab -->	
 
 <!-- tab 宣傳影片-->
-{%youtube  %}
+{%youtube Y5G2Np5RSEc %}
+{%youtube dlZ7km046Cc %}
+{%youtube htfrZ3HoU30 %}
 <!-- endtab -->
 {% endtabs %}
 <!-- endtab -->
